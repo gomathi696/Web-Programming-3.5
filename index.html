@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<style>
+	.a{
+		background-color:pink;
+	}
+	.b{
+		border: 2px solid black;
+	}
+	.c{
+		text-align:center;
+	}
+	.d{
+		width:300px;
+	}
+	.e{
+		width:400px;
+	}
+</style>
+</head>
+
+<body>
+<form>
+<label>
+<fieldset class="a b">
+	<h1 class="c">Student Registration Form</h1><br><br>
+	Roll no. :
+	<input type="text" style="margin-left:118px" class="d"><br><br>
+	Student name :
+	<input type="text" placeholder="First Name" style="margin-left:84px" class="d"><br>
+	<input type="text" placeholder="Last Name" class="d"><br><br>
+	Father's Name : 
+	<input type="text" style="margin-left:79px" class="d"><br><br>
+	Date :
+	<input type="date" placeholder="dd-mm-yyyy"> (DD-MM-YYYY)<br><br>
+	Mobile no. : 
+	<input type="text" style="margin-left:103px" class="d"><br><br>
+	Email id :
+	<input type="text" style="margin-left:119px" class="d"><br><br>
+	Password :
+	<input type="text" style="margin-left:112px" class="d"><br><br>
+	Gender : 
+	<fieldset class="e" style="margin-left:185px">
+		<legend>Select Gender</legend>
+		<input type="radio" name="gender">Male
+		<input type="radio" name="gender">Female
+	</fieldset><br><br>
+	Department :
+	<fieldset class="e" style="margin-left:185px">
+		<legend>Select Department</legend>
+		<input type="checkbox">CSE
+		<input type="checkbox">IT
+		<input type="checkbox">ECE
+		<input type="checkbox">Civil
+		<input type="checkbox">Mech
+	</fieldset><br><br>
+	<hr>
+	City :
+	<input type="text" style="margin-left:145px" class="d"><br><br>
+	Address : <textarea rows="5" cols="39" style="margin-left:120px"></textarea><br><br>
+	<button style="margin-left:350px">Register</button>
+</fieldset>
+</label>
+</form>
+</body>
+</html>
